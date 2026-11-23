@@ -12,6 +12,9 @@ def test_age_filter_recomputes_counts_and_empty_selection_is_handled(monkeypatch
     assert not at.exception
     assert len(at.metric)==4
     initial=at.metric[0].value
+    at.radio[0].set_value('Record counts').run()
+    assert not at.exception
+    assert at.metric[0].value==initial
     at.multiselect[0].set_value(['7+ years']).run()
     assert not at.exception
     assert at.metric[0].value != initial

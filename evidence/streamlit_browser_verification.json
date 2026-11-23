@@ -31,6 +31,14 @@
       "result": "10,439 outcomes and 53.5% adoption share restored"
     }
   ],
-  "automated_app_and_python_tests": "9 passed",
-  "screenshots": "Genuine browser captures in screenshots/"
+  "automated_app_and_python_tests": "11 passed",
+  "screenshots": "Genuine browser captures in screenshots/",
+  "optimization_browser_checks": {
+    "month_clicked": "2026-06",
+    "focused_outcome_records": 915,
+    "record_count_axis_max": 600,
+    "headline_metrics_keep_sidebar_window": true,
+    "narrow_screen_metrics": "2 columns",
+    "desktop_metrics": "4 columns"
+  }
 }

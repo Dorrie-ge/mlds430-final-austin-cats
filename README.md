@@ -94,11 +94,19 @@ Open `http://localhost:8501`. Select **Recorded successful run** to use the
 included exports from an actual successful Snowflake/dbt execution. This mode
 is labeled and does not claim live updates. The two main components are:
 
-- Monthly intake/outcome trend with month-range and age filters.
-- Outcome composition by age with count, denominator, and share tooltips.
+- Monthly intake/outcome trend with month-range and age filters; click a month
+  to focus the outcome comparison below. Clear the focus to return to the full
+  window. Sidebar filter changes reset the chart selection.
+- Outcome composition by age with percentage/count switching, explicit sample
+  sizes, and count/denominator/share tooltips. Filter-aware peak and adoption-share
+  observations are calculated from the selected records.
 
-A definitions/quality panel and filtered-count download support interpretation.
+A definitions/quality panel and two CSV downloads support interpretation. Downloads
+include their date/age scope and snapshot batch for reproducibility. The four
+headline metrics describe the sidebar date window; a clicked month focuses only
+the outcome comparison. Headline cards use two columns on narrow screens.
 The app defaults to full interior months; selected boundary months are flagged.
+See the [June 2026 linked-view example](evidence/screenshots/06_linked_june_outcomes.png).
 
 ## Reproduce the warehouse pipeline
 

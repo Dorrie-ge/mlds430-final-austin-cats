@@ -9,8 +9,8 @@ Do not claim the local daily scheduler runs when the computer/containers are off
 | 0:00-0:20 | App title and two questions | Why you chose shelter cats, what you want to compare, and that this is Austin shelter event data. Add your own motivation. |
 | 0:20-0:45 | README architecture diagram | Public Socrata APIs → Python → raw Snowflake batch → dbt → Streamlit. Airflow coordinates the whole refresh. |
 | 0:45-1:10 | dbt models and tests | Staging parses JSON and computes age at intake. Mart tables aggregate monthly counts and outcome groups. Explain one test and the publication gate. |
-| 1:10-1:40 | Monthly-flow chart | Choose a month range or age group and show the result changes. Mention partial months and the difference between records and individual cats. |
-| 1:40-2:10 | Outcome composition chart | Show age groups, a tooltip with count/denominator, and one observation from the selected data. Say adoption share is among outcome records, not eventual adoption probability. |
+| 1:10-1:40 | Monthly-flow chart | Choose a month range or age group, then click June 2026 in the trend to focus the outcome view. Mention partial months and the difference between records and individual cats. |
+| 1:40-2:10 | Outcome composition chart | Show the linked month label, switch Share (%) to Record counts, and point out the visible age-group sample sizes. Say adoption share is among outcome records, not eventual adoption probability. |
 | 2:10-2:30 | Airflow success graph and task log | Show the actual five-task live refresh. Explain retries and that failed tests prevent publication. |
 | 2:30-2:40 | README or app quality panel | One limitation (unknown birth dates/repeated statuses) and one future improvement. |
 
@@ -42,3 +42,11 @@ these are descriptive shares among recorded outcomes, not eventual adoption odds
 The actual final DAG completed five tasks and 52 dbt tests passed.
 
 If using live mode after a later refresh, confirm the displayed numbers again.
+
+## Optional interaction demo
+
+Click June 2026 on the trend: the outcome comparison becomes **915 status
+records** for that month. The headline metrics retain the full sidebar period;
+the comparison states its own scope. Switch to Record counts to show why equal
+percentage-height bars can represent very different sample sizes, then clear
+the month focus before quoting the completed-period figures above.

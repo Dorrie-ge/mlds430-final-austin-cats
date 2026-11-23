@@ -66,3 +66,13 @@ Full daily cat snapshots capture historical corrections. Extraction checks count
 and source `rowsUpdatedAt` before/after pagination; these checks reduce drift but
 are not a transactionally frozen API snapshot. Raw batches are append-only;
 only a validated, tested, reconciled batch is marked PUBLISHED for the app.
+
+## Linked dashboard scopes
+
+The four headline metrics use the sidebar date range and age selection. Clicking
+a trend point restricts only the outcome comparison and its table/CSV to that
+month. Its date and record count are displayed explicitly. Clear month focus or
+change sidebar filters to return to the full selected window. Switching between
+shares and counts changes only the visual encoding, not the underlying records
+or denominator. The comparison table shows every displayed age group's sample
+size. CSV exports include date/age scope and batch provenance.
