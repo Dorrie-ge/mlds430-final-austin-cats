@@ -1,0 +1,222 @@
+version: 2
+models:
+- name: stg_cat_intakes
+  description: Current selected batch staging view.
+  columns:
+  - name: event_id
+    description: Unique source intake-event ID within the selected batch.
+    data_tests:
+    - not_null
+    - unique
+  - name: animal_id
+    description: Animal identifier; repeated admissions are retained.
+    data_tests:
+    - not_null
+  - name: intake_at
+    description: Source local intake timestamp; not extraction time.
+    data_tests:
+    - not_null
+  - name: age_group
+    description: Estimated age at intake; Unknown retains missing or invalid values.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - Under 6 months
+          - 6-11 months
+          - 1-6 years
+          - 7+ years
+          - Unknown
+- name: stg_cat_outcomes
+  description: Current selected batch staging view.
+  columns:
+  - name: event_id
+    description: Unique outgoing-status record ID; not a unique stay.
+    data_tests:
+    - not_null
+    - unique
+  - name: animal_id
+    description: Animal identifier; not a join key by itself.
+    data_tests:
+    - not_null
+  - name: outcome_at
+    description: Source outgoing-status timestamp.
+    data_tests:
+    - not_null
+  - name: intake_at
+    description: Recorded intake time supplied by the outcome source.
+    data_tests:
+    - not_null
+  - name: age_group
+    description: Estimated age at intake; not age at exit.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - Under 6 months
+          - 6-11 months
+          - 1-6 years
+          - 7+ years
+          - Unknown
+  - name: outcome_group
+    description: Explicit seed mapping from raw status; unmapped values fail tests.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - Adoption
+          - Transfer
+          - Reclaimed
+          - Return to habitat
+          - Euthanasia
+          - Unassisted death
+          - Dead on arrival / disposition
+          - Other recorded statuses
+- name: mart_cat_monthly_flow
+  description: Batch-versioned incremental Snowflake table, preserving earlier published
+    batches.
+  columns:
+  - name: row_key
+    description: Hash of batch, month, and age; idempotent incremental merge key.
+    data_tests:
+    - not_null
+    - unique
+  - name: batch_id
+    description: Snapshot batch; app reads published batches only.
+    data_tests:
+    - not_null
+  - name: event_month
+    description: Intake month for intake count; exit month for outcome count.
+    data_tests:
+    - not_null
+  - name: age_group
+    description: Age at the corresponding intake.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - Under 6 months
+          - 6-11 months
+          - 1-6 years
+          - 7+ years
+          - Unknown
+  - name: intake_records
+    description: Intake-event count, not distinct cats.
+    data_tests:
+    - not_null
+  - name: outcome_records
+    description: Outgoing-status record count, not unique completed stays.
+    data_tests:
+    - not_null
+- name: mart_cat_age_outcomes
+  description: Batch-versioned incremental Snowflake table, preserving earlier published
+    batches.
+  columns:
+  - name: row_key
+    description: Hash of batch, outcome month, age, and status group.
+    data_tests:
+    - not_null
+    - unique
+  - name: batch_id
+    description: Published snapshot version.
+    data_tests:
+    - not_null
+  - name: event_month
+    description: Month of outgoing-status update.
+    data_tests:
+    - not_null
+  - name: age_group
+    description: Estimated age at intake.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - Under 6 months
+          - 6-11 months
+          - 1-6 years
+          - 7+ years
+          - Unknown
+  - name: outcome_group
+    description: Grouped raw outgoing status.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - Adoption
+          - Transfer
+          - Reclaimed
+          - Return to habitat
+          - Euthanasia
+          - Unassisted death
+          - Dead on arrival / disposition
+          - Other recorded statuses
+  - name: record_count
+    description: Additive status-record count; percentages calculated after filters.
+    data_tests:
+    - not_null
+  - name: repeated_stay_records
+    description: Records sharing animal and intake timestamp with another outcome.
+    data_tests:
+    - not_null
+  - name: invalid_duration_records
+    description: Records with negative elapsed or reported stay.
+    data_tests:
+    - not_null
+- name: mart_data_quality
+  description: Batch-versioned incremental Snowflake table, preserving earlier published
+    batches.
+  columns:
+  - name: row_key
+    description: Batch hash.
+    data_tests:
+    - not_null
+    - unique
+  - name: batch_id
+    description: Batch under validation.
+    data_tests:
+    - not_null
+  - name: intake_rows
+    description: Intake count for reconciliation.
+    data_tests:
+    - not_null
+  - name: outcome_rows
+    description: Outcome count for reconciliation.
+    data_tests:
+    - not_null
+  - name: unknown_age_intakes
+    description: Missing or invalid age retained as Unknown.
+    data_tests:
+    - not_null
+  - name: unknown_age_outcomes
+    description: Outcome records with Unknown age.
+    data_tests:
+    - not_null
+  - name: invalid_durations
+    description: Negative elapsed/reported duration.
+    data_tests:
+    - not_null
+  - name: repeated_stay_records
+    description: Number of flagged status records, not excess count.
+    data_tests:
+    - not_null
+  - name: unmapped_status_records
+    description: New statuses requiring review.
+    data_tests:
+    - not_null
+seeds:
+- name: outcome_mapping
+  description: Reviewed explicit status categories for the current ShelterBuddy source.
+  columns:
+  - name: raw_status
+    data_tests:
+    - not_null
+    - unique
+  - name: outcome_group
+    data_tests:
+    - not_null

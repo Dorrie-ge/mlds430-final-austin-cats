@@ -1,0 +1,8 @@
+.git
+.env
+.astro
+docker-compose.override.yml
+include/
+*.p8
+*.pem
+*.key

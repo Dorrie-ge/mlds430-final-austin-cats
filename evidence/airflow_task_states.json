@@ -1,0 +1,86 @@
+{
+  "final_live_20261123_01": [
+    {
+      "dag_id": "austin_cats_daily",
+      "logical_date": "",
+      "task_id": "extract_current_cats",
+      "state": "success",
+      "start_date": "2026-11-23T22:26:49.083110+00:00",
+      "end_date": "2026-11-23T22:27:00.862342+00:00"
+    },
+    {
+      "dag_id": "austin_cats_daily",
+      "logical_date": "",
+      "task_id": "validate_snapshot",
+      "state": "success",
+      "start_date": "2026-11-23T22:27:01.158203+00:00",
+      "end_date": "2026-11-23T22:27:01.325550+00:00"
+    },
+    {
+      "dag_id": "austin_cats_daily",
+      "logical_date": "",
+      "task_id": "load_snowflake",
+      "state": "success",
+      "start_date": "2026-11-23T22:27:02.268015+00:00",
+      "end_date": "2026-11-23T22:27:31.674121+00:00"
+    },
+    {
+      "dag_id": "austin_cats_daily",
+      "logical_date": "",
+      "task_id": "dbt_build_and_test",
+      "state": "success",
+      "start_date": "2026-11-23T22:27:32.373998+00:00",
+      "end_date": "2026-11-23T22:27:47.485041+00:00"
+    },
+    {
+      "dag_id": "austin_cats_daily",
+      "logical_date": "",
+      "task_id": "verify_and_publish",
+      "state": "success",
+      "start_date": "2026-11-23T22:27:48.618312+00:00",
+      "end_date": "2026-11-23T22:27:51.476527+00:00"
+    }
+  ],
+  "final_live_20261123_02": [
+    {
+      "dag_id": "austin_cats_daily",
+      "logical_date": "",
+      "task_id": "load_snowflake",
+      "state": "success",
+      "start_date": "2026-11-23T22:29:18.807937+00:00",
+      "end_date": "2026-11-23T22:29:39.738424+00:00"
+    },
+    {
+      "dag_id": "austin_cats_daily",
+      "logical_date": "",
+      "task_id": "dbt_build_and_test",
+      "state": "success",
+      "start_date": "2026-11-23T22:29:40.112032+00:00",
+      "end_date": "2026-11-23T22:29:55.040835+00:00"
+    },
+    {
+      "dag_id": "austin_cats_daily",
+      "logical_date": "",
+      "task_id": "verify_and_publish",
+      "state": "success",
+      "start_date": "2026-11-23T22:29:55.881485+00:00",
+      "end_date": "2026-11-23T22:29:59.852063+00:00"
+    },
+    {
+      "dag_id": "austin_cats_daily",
+      "logical_date": "",
+      "task_id": "extract_current_cats",
+      "state": "success",
+      "start_date": "2026-11-23T22:29:11.661058+00:00",
+      "end_date": "2026-11-23T22:29:17.649979+00:00"
+    },
+    {
+      "dag_id": "austin_cats_daily",
+      "logical_date": "",
+      "task_id": "validate_snapshot",
+      "state": "success",
+      "start_date": "2026-11-23T22:29:17.771636+00:00",
+      "end_date": "2026-11-23T22:29:17.916835+00:00"
+    }
+  ]
+}

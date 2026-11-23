@@ -1,0 +1,24 @@
+{
+  "batch_id": "af_2e3024df1eb925daec71",
+  "independent_python_reconciliation": "PASS",
+  "monthly_flow_rows": 95,
+  "age_outcome_rows": 504,
+  "query_ids": {
+    "monthly_flow": "01c89cc7-030a-1500-0012-c366000c9502",
+    "age_outcomes": "01c89cc7-030a-1500-0012-c366000c9506",
+    "data_quality": "01c89cc7-030a-1500-0012-c366000c950a"
+  },
+  "data_quality": [
+    {
+      "row_key": "bade461bc553e1777fb883c00f7a8f14",
+      "batch_id": "af_2e3024df1eb925daec71",
+      "intake_rows": 11292,
+      "outcome_rows": 11366,
+      "unknown_age_intakes": 618,
+      "unknown_age_outcomes": 655,
+      "invalid_durations": 8,
+      "repeated_stay_records": 50,
+      "unmapped_status_records": 0
+    }
+  ]
+}

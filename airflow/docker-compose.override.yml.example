@@ -1,0 +1,17 @@
+services:
+  scheduler:
+    user: "${FINAL_RUNTIME_UID:-501}:0"
+    volumes:
+      - ${FINAL_PRIVATE_KEY_PATH}:/usr/local/airflow/include/pipeline_key.p8:ro
+  dag-processor:
+    user: "${FINAL_RUNTIME_UID:-501}:0"
+    volumes:
+      - ${FINAL_PRIVATE_KEY_PATH}:/usr/local/airflow/include/pipeline_key.p8:ro
+  api-server:
+    user: "${FINAL_RUNTIME_UID:-501}:0"
+    volumes:
+      - ${FINAL_PRIVATE_KEY_PATH}:/usr/local/airflow/include/pipeline_key.p8:ro
+  triggerer:
+    user: "${FINAL_RUNTIME_UID:-501}:0"
+    volumes:
+      - ${FINAL_PRIVATE_KEY_PATH}:/usr/local/airflow/include/pipeline_key.p8:ro

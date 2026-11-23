@@ -1,0 +1,20 @@
+{
+  "batch_id": "af_2e3024df1eb925daec71",
+  "fetched_at": "2026-11-23T22:29:11.870254+00:00",
+  "sources": {
+    "intakes": {
+      "dataset_id": "pyqf-r2dc",
+      "url": "https://data.austintexas.gov/resource/pyqf-r2dc.json",
+      "rows": 11292,
+      "sha256": "e7e4bb03e41b7be27c1c596997b55022fb801b9a6eba337d1dab32d25e709173",
+      "rows_updated_at": 1795471220
+    },
+    "outcomes": {
+      "dataset_id": "gsvs-ypi7",
+      "url": "https://data.austintexas.gov/resource/gsvs-ypi7.json",
+      "rows": 11366,
+      "sha256": "ed893049ec4154afded3cdc5dc929c01e017076f02805a0babadb5660aef8408",
+      "rows_updated_at": 1795467620
+    }
+  }
+}

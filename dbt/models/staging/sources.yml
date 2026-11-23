@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: raw
+    database: MLDS430_FINAL
+    schema: RAW
+    description: Validated whole-source cat snapshots. Only a complete two-source transaction becomes LOADED.
+    tables:
+      - name: raw_records
+        description: JSON source records retained by dataset and batch; no animal names or street addresses.
+      - name: batches
+        description: Extraction metadata and publication gate. Streamlit reads PUBLISHED batches only.

@@ -1,0 +1,29 @@
+{
+  "verified_at_utc": "2026-11-23T22:34:25.083345+00:00",
+  "status": "Implementation verified; repository files and video outline prepared. Recording and external submission remain student actions.",
+  "snowflake_setup_executed": true,
+  "scope": "MLDS430_FINAL.RAW and ANALYTICS; HW2_WH; pipeline identity plus separate read-only app identity",
+  "snapshot_batch": "af_2e3024df1eb925daec71",
+  "intake_records": 11292,
+  "outcome_records": 11366,
+  "dbt_models": 5,
+  "dbt_seed_tables": 1,
+  "dbt_tests_passed": 52,
+  "python_and_app_tests_passed": 9,
+  "independent_raw_to_mart_reconciliation": "PASS: every monthly/age/status aggregate",
+  "idempotent_reload": "PASS: existing published batch skipped; no duplicate insertion",
+  "airflow_successful_manual_runs": [
+    "final_live_20261123_01",
+    "final_live_20261123_02"
+  ],
+  "airflow_successful_scheduled_run": "scheduled__2026-11-23T14:00:00+00:00",
+  "daily_schedule": "08:00 America/Chicago",
+  "dag_paused": false,
+  "containers_running": true,
+  "streamlit_live_verified": true,
+  "streamlit_url": "http://127.0.0.1:8501",
+  "airflow_url": "http://localhost:8080",
+  "github_remote_created": false,
+  "video_recorded": false,
+  "canvas_submitted": false
+}

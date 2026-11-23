@@ -1,0 +1,29 @@
+[
+  {
+    "dag_id": "austin_cats_daily",
+    "run_id": "final_live_20261123_02",
+    "state": "success",
+    "run_after": "2026-11-23T22:28:55.740386+00:00",
+    "logical_date": "",
+    "start_date": "2026-11-23T22:29:11.520466+00:00",
+    "end_date": "2026-11-23T22:30:00.015703+00:00"
+  },
+  {
+    "dag_id": "austin_cats_daily",
+    "run_id": "final_live_20261123_01",
+    "state": "success",
+    "run_after": "2026-11-23T22:26:38.481813+00:00",
+    "logical_date": "",
+    "start_date": "2026-11-23T22:26:48.549404+00:00",
+    "end_date": "2026-11-23T22:27:52.351513+00:00"
+  },
+  {
+    "dag_id": "austin_cats_daily",
+    "run_id": "scheduled__2026-11-23T14:00:00+00:00",
+    "state": "success",
+    "run_after": "2026-11-23T14:00:00+00:00",
+    "logical_date": "2026-11-23T14:00:00+00:00",
+    "start_date": "2026-11-23T22:28:14.449314+00:00",
+    "end_date": "2026-11-23T22:29:10.985394+00:00"
+  }
+]

@@ -1,0 +1,47 @@
+{"timestamp":"2026-11-23T22:29:55.908321Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-11-23T22:29:55.908834Z","level":"info","event":"Filling up the DagBag from /usr/local/airflow/dags/austin_cats_pipeline.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":599}
+{"timestamp":"2026-11-23T22:29:55.920237Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 288. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-11-23T22:29:55.930444Z","level":"info","event":"TaskInstance Details: ","dag_id":"austin_cats_daily","task_id":"verify_and_publish","dagrun_id":"final_live_20261123_02","map_index":-1,"run_start_date":"2026-11-23T22:29:55.881485Z","try_number":1,"op_classpath":["airflow.providers.standard.operators.python.PythonOperator","airflow.providers.common.compat.standard.operators.BaseAsyncOperator"],"logger":"astronomer.runtime.listener","filename":"listener.py","lineno":23}
+{"timestamp":"2026-11-23T22:29:56.263302Z","level":"info","event":"Snowflake Connector for Python Version: 4.8.1, Python Version: 3.12.16, Platform: Linux-6.10.14-linuxkit-aarch64-with-glibc2.36","logger":"snowflake.connector.connection","filename":"connection.py","lineno":686}
+{"timestamp":"2026-11-23T22:29:56.263591Z","level":"info","event":"Connecting to GLOBAL Snowflake domain","logger":"snowflake.connector.connection","filename":"connection.py","lineno":1897}
+{"timestamp":"2026-11-23T22:29:59.734752Z","level":"info","event":"{","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.736211Z","level":"info","event":"  \"batch_id\": \"af_2e3024df1eb925daec71\",","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.736429Z","level":"info","event":"  \"dbt_invocation_id\": \"33802390-ffd5-49fb-9149-8252122c5369\",","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.736532Z","level":"info","event":"  \"dbt_successful_nodes\": 58,","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.736624Z","level":"info","event":"  \"checks\": {","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.736695Z","level":"info","event":"    \"flow\": {","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.736771Z","level":"info","event":"      \"actual\": [","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.737009Z","level":"info","event":"        11292,","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.737161Z","level":"info","event":"        11366","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.737244Z","level":"info","event":"      ],","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.738348Z","level":"info","event":"      \"expected\": [","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.738495Z","level":"info","event":"        11292,","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.738561Z","level":"info","event":"        11366","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.738726Z","level":"info","event":"      ],","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.738994Z","level":"info","event":"      \"query_id\": \"01c89cc5-030a-1575-0012-c366000cc30e\"","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.739165Z","level":"info","event":"    },","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.739456Z","level":"info","event":"    \"outcomes\": {","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.739793Z","level":"info","event":"      \"actual\": [","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.739917Z","level":"info","event":"        11366","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.740153Z","level":"info","event":"      ],","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.740523Z","level":"info","event":"      \"expected\": [","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.740663Z","level":"info","event":"        11366","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.740800Z","level":"info","event":"      ],","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.741293Z","level":"info","event":"      \"query_id\": \"01c89cc5-030a-1500-0012-c366000c94fa\"","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.741453Z","level":"info","event":"    },","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.741536Z","level":"info","event":"    \"quality\": {","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.741706Z","level":"info","event":"      \"actual\": [","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.741805Z","level":"info","event":"        11292,","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.741880Z","level":"info","event":"        11366","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.741984Z","level":"info","event":"      ],","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.742052Z","level":"info","event":"      \"expected\": [","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.742102Z","level":"info","event":"        11292,","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.742645Z","level":"info","event":"        11366","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.742718Z","level":"info","event":"      ],","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.742786Z","level":"info","event":"      \"query_id\": \"01c89cc5-030a-172d-0012-c366000cb32e\"","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.742880Z","level":"info","event":"    }","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.742932Z","level":"info","event":"  },","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.742976Z","level":"info","event":"  \"publish_query_id\": \"01c89cc5-030a-1575-0012-c366000cc312\"","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.743020Z","level":"info","event":"}","logger":"task.stdout"}
+{"timestamp":"2026-11-23T22:29:59.821536Z","level":"info","event":"Done. Returned value was: {'batch_id': 'af_2e3024df1eb925daec71', 'dbt_invocation_id': '33802390-ffd5-49fb-9149-8252122c5369', 'dbt_successful_nodes': 58, 'checks': {'flow': {'actual': (11292, 11366), 'expected': (11292, 11366), 'query_id': '01c89cc5-030a-1575-0012-c366000cc30e'}, 'outcomes': {'actual': (11366,), 'expected': (11366,), 'query_id': '01c89cc5-030a-1500-0012-c366000c94fa'}, 'quality': {'actual': (11292, 11366), 'expected': (11292, 11366), 'query_id': '01c89cc5-030a-172d-0012-c366000cb32e'}}, 'publish_query_id': '01c89cc5-030a-1575-0012-c366000cc312'}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":233}
+{"timestamp":"2026-11-23T22:29:59.824244Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('01a20a86-cb50-7a51-8dc5-70464a903ba9'), task_id='verify_and_publish', dag_id='austin_cats_daily', run_id='final_live_20261123_02', try_number=1, dag_version_id=UUID('01a20a47-1b4a-7cb7-a5b8-1c531664b072'), map_index=-1, hostname='d2a7df144dee', context_carrier={}, task=<Task(PythonOperator): verify_and_publish>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2026, 11, 23, 22, 29, 55, 881485, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1608}

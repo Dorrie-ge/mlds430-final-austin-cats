@@ -1,0 +1,35 @@
+[
+  {
+    "animal_id": "10015",
+    "date_of_birth": "2025-03-16T00:00:00.000",
+    "id": "10007",
+    "primary_breed": "Domestic Medium Hair",
+    "sex": "Male",
+    "source_date": "2025-06-16T11:53:00.000",
+    "source_name": "Stray",
+    "timestamp": "2026-11-23T00:15:34.000",
+    "type": "Cat"
+  },
+  {
+    "animal_id": "10017",
+    "date_of_birth": "2023-06-16T00:00:00.000",
+    "id": "10011",
+    "primary_breed": "Domestic Shorthair",
+    "sex": "Female",
+    "source_date": "2025-06-16T12:17:00.000",
+    "source_name": "Community Animal - Program",
+    "timestamp": "2026-11-23T00:15:34.000",
+    "type": "Cat"
+  },
+  {
+    "animal_id": "10018",
+    "date_of_birth": "2025-01-16T00:00:00.000",
+    "id": "10012",
+    "primary_breed": "Domestic Shorthair",
+    "sex": "Female",
+    "source_date": "2025-06-16T12:17:00.000",
+    "source_name": "Community Animal - Program",
+    "timestamp": "2026-11-23T00:15:34.000",
+    "type": "Cat"
+  }
+]

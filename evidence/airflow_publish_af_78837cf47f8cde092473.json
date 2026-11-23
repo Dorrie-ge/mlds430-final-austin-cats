@@ -1,0 +1,39 @@
+{
+  "batch_id": "af_78837cf47f8cde092473",
+  "dbt_invocation_id": "916bf170-d2e5-4369-941b-ef6440b48261",
+  "dbt_successful_nodes": 57,
+  "checks": {
+    "flow": {
+      "actual": [
+        11292,
+        11366
+      ],
+      "expected": [
+        11292,
+        11366
+      ],
+      "query_id": "01c89cc3-030a-1500-0012-c366000c9382"
+    },
+    "outcomes": {
+      "actual": [
+        11366
+      ],
+      "expected": [
+        11366
+      ],
+      "query_id": "01c89cc3-030a-172d-0012-c366000cb206"
+    },
+    "quality": {
+      "actual": [
+        11292,
+        11366
+      ],
+      "expected": [
+        11292,
+        11366
+      ],
+      "query_id": "01c89cc3-030a-1575-0012-c366000cc1ee"
+    }
+  },
+  "publish_query_id": "01c89cc3-030a-1500-0012-c366000c9386"
+}

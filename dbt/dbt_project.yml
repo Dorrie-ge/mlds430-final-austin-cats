@@ -1,0 +1,17 @@
+name: austin_cats
+version: '1.0.0'
+config-version: 2
+profile: austin_cats
+model-paths: [models]
+seed-paths: [seeds]
+test-paths: [tests]
+macro-paths: [macros]
+clean-targets: [target, dbt_packages]
+models:
+  austin_cats:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: incremental
+      +incremental_strategy: merge
+      +unique_key: row_key

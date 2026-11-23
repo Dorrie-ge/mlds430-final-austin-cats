@@ -1,0 +1,12 @@
+[
+  {
+    "dag_id": "austin_cats_daily",
+    "fileloc": "/usr/local/airflow/dags/austin_cats_pipeline.py",
+    "owners": [
+      "shuoyu"
+    ],
+    "is_paused": "False",
+    "bundle_name": "dags-folder",
+    "bundle_version": null
+  }
+]

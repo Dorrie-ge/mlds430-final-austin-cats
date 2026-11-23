@@ -1,0 +1,26 @@
+raw_status,outcome_group
+Adopted,Adoption
+Adopted Unaltered,Adoption
+Adopted Offsite,Adoption
+Adopted Altered,Adoption
+Adopted Offsite(Altered),Adoption
+Adopted to Finder,Adoption
+Adopted Offsite(Unaltered),Adoption
+Transfer Out,Transfer
+Reclaimed,Reclaimed
+Redemption (Offsite),Reclaimed
+Return to Habitat,Return to habitat
+Euthanized,Euthanasia
+Euthanasia - RTO,Euthanasia
+Unassisted Death,Unassisted death
+Unassisted Death - In Foster,Unassisted death
+Unassisted Death - In Transit,Unassisted death
+DOA,Dead on arrival / disposition
+DOA - Final Disposition,Dead on arrival / disposition
+DOA - Released to Owner,Dead on arrival / disposition
+Interred,Dead on arrival / disposition
+Cremated,Dead on arrival / disposition
+Bite Quarantine (Home),Other recorded statuses
+Unresolved File,Other recorded statuses
+Lost,Other recorded statuses
+Escaped,Other recorded statuses

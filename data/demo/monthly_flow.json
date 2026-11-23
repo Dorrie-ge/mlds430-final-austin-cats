@@ -1,0 +1,857 @@
+[
+  {
+    "row_key": "006a38b6d5c2e7165e4b40ffc098eb7c",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-11-01",
+    "age_group": "7+ years",
+    "intake_records": 15,
+    "outcome_records": 15
+  },
+  {
+    "row_key": "029279ee4523abcec60a144dba3af659",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-06-01",
+    "age_group": "Unknown",
+    "intake_records": 66,
+    "outcome_records": 72
+  },
+  {
+    "row_key": "0542ba8b67dd9e6dbb2d75fc68b84d88",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-04-01",
+    "age_group": "6-11 months",
+    "intake_records": 34,
+    "outcome_records": 33
+  },
+  {
+    "row_key": "085e7f7f007d2aad55a4e46616f6fd60",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-12-01",
+    "age_group": "1-6 years",
+    "intake_records": 131,
+    "outcome_records": 146
+  },
+  {
+    "row_key": "0c3067e10bfdecd6b0db96a957cc4327",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-07-01",
+    "age_group": "1-6 years",
+    "intake_records": 192,
+    "outcome_records": 209
+  },
+  {
+    "row_key": "118f7812806e3e43fef19eee4d30d1e9",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-10-01",
+    "age_group": "6-11 months",
+    "intake_records": 48,
+    "outcome_records": 50
+  },
+  {
+    "row_key": "12aae1235152ddad0b8d101e04170501",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-09-01",
+    "age_group": "7+ years",
+    "intake_records": 18,
+    "outcome_records": 11
+  },
+  {
+    "row_key": "1c275c3eb1948e576c3d21e84eb5fd4f",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-09-01",
+    "age_group": "Under 6 months",
+    "intake_records": 407,
+    "outcome_records": 431
+  },
+  {
+    "row_key": "1cc858eb9687d612263fb032c59577e6",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-05-01",
+    "age_group": "Under 6 months",
+    "intake_records": 544,
+    "outcome_records": 385
+  },
+  {
+    "row_key": "1e474af11204a0e713c8c13557593415",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-03-01",
+    "age_group": "Unknown",
+    "intake_records": 28,
+    "outcome_records": 22
+  },
+  {
+    "row_key": "1ee92498f72f9a7c07c9c913ff84c48e",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-02-01",
+    "age_group": "Under 6 months",
+    "intake_records": 63,
+    "outcome_records": 81
+  },
+  {
+    "row_key": "1fe87b671618bece4e9bdeccf158d7ad",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-02-01",
+    "age_group": "Unknown",
+    "intake_records": 36,
+    "outcome_records": 30
+  },
+  {
+    "row_key": "23ffdc5e18d225628caa3af2214ef6e9",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-06-01",
+    "age_group": "1-6 years",
+    "intake_records": 159,
+    "outcome_records": 162
+  },
+  {
+    "row_key": "23ffef8304c74010b0e4c92c5897e18a",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-01-01",
+    "age_group": "Under 6 months",
+    "intake_records": 116,
+    "outcome_records": 170
+  },
+  {
+    "row_key": "250948890ab6d26d751b3f685100a5ee",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-08-01",
+    "age_group": "Under 6 months",
+    "intake_records": 329,
+    "outcome_records": 389
+  },
+  {
+    "row_key": "284b7546c2b109f98bb6e3e675285d80",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-10-01",
+    "age_group": "Under 6 months",
+    "intake_records": 354,
+    "outcome_records": 358
+  },
+  {
+    "row_key": "2bf8b970ed17e027a918be2e4f8e4992",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-08-01",
+    "age_group": "6-11 months",
+    "intake_records": 44,
+    "outcome_records": 47
+  },
+  {
+    "row_key": "2d3af556a77d511d67cba7a0e3c8186e",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-05-01",
+    "age_group": "1-6 years",
+    "intake_records": 175,
+    "outcome_records": 144
+  },
+  {
+    "row_key": "32fe2968c5e18744b5fdbde203ef5de6",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-07-01",
+    "age_group": "6-11 months",
+    "intake_records": 20,
+    "outcome_records": 20
+  },
+  {
+    "row_key": "34415e13b0cd756afeec0ecf90d293cf",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-05-01",
+    "age_group": "6-11 months",
+    "intake_records": 28,
+    "outcome_records": 28
+  },
+  {
+    "row_key": "383ec467e7cbef0f978ca8299ba813de",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-08-01",
+    "age_group": "6-11 months",
+    "intake_records": 22,
+    "outcome_records": 23
+  },
+  {
+    "row_key": "3d5ffe6beb673c9e12fb5a3430f35b67",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-06-01",
+    "age_group": "Under 6 months",
+    "intake_records": 629,
+    "outcome_records": 411
+  },
+  {
+    "row_key": "3da0b1e1b520544cebb9ac6d612eca70",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-08-01",
+    "age_group": "Unknown",
+    "intake_records": 30,
+    "outcome_records": 34
+  },
+  {
+    "row_key": "3e841ab24e1f53de4216df040ad1c5ce",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-11-01",
+    "age_group": "Unknown",
+    "intake_records": 18,
+    "outcome_records": 14
+  },
+  {
+    "row_key": "3eb7f3f7a8327c57df574bf5621514bb",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-09-01",
+    "age_group": "6-11 months",
+    "intake_records": 33,
+    "outcome_records": 26
+  },
+  {
+    "row_key": "41acff47b208085382e9129cbf181505",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-12-01",
+    "age_group": "7+ years",
+    "intake_records": 18,
+    "outcome_records": 18
+  },
+  {
+    "row_key": "43c4603403662416c2717085e21d9d67",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-03-01",
+    "age_group": "7+ years",
+    "intake_records": 20,
+    "outcome_records": 15
+  },
+  {
+    "row_key": "4479812abe92865251087f08cfb3e75b",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-04-01",
+    "age_group": "7+ years",
+    "intake_records": 20,
+    "outcome_records": 29
+  },
+  {
+    "row_key": "46eb7efa7639761a424036a9a577accf",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-08-01",
+    "age_group": "Unknown",
+    "intake_records": 11,
+    "outcome_records": 20
+  },
+  {
+    "row_key": "486abf3670799c21601c3d7503050f84",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-03-01",
+    "age_group": "1-6 years",
+    "intake_records": 198,
+    "outcome_records": 220
+  },
+  {
+    "row_key": "4c4a16a6de9c46c3e01368461ab8ef63",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-07-01",
+    "age_group": "7+ years",
+    "intake_records": 15,
+    "outcome_records": 11
+  },
+  {
+    "row_key": "54477d5c6bbba9bc5a158ad79428b091",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-11-01",
+    "age_group": "1-6 years",
+    "intake_records": 116,
+    "outcome_records": 172
+  },
+  {
+    "row_key": "59c19575d12c09bb2c7dd888feaa865e",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-11-01",
+    "age_group": "Unknown",
+    "intake_records": 9,
+    "outcome_records": 13
+  },
+  {
+    "row_key": "5ad2400ce80285c1ca5bbed3768a1b4e",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-10-01",
+    "age_group": "Unknown",
+    "intake_records": 15,
+    "outcome_records": 16
+  },
+  {
+    "row_key": "5cc52d7928d17bdce66180f84d0f25ef",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-05-01",
+    "age_group": "1-6 years",
+    "intake_records": 228,
+    "outcome_records": 225
+  },
+  {
+    "row_key": "61774f70012a6e67ff146625080393ce",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-07-01",
+    "age_group": "Unknown",
+    "intake_records": 29,
+    "outcome_records": 34
+  },
+  {
+    "row_key": "647c96cb2b7bd059ef777c92ce6934c3",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-12-01",
+    "age_group": "Under 6 months",
+    "intake_records": 145,
+    "outcome_records": 303
+  },
+  {
+    "row_key": "64ca6b3532fdab9d575c0fbee708ef29",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-11-01",
+    "age_group": "Under 6 months",
+    "intake_records": 223,
+    "outcome_records": 198
+  },
+  {
+    "row_key": "67880cb632a6471920a06dcc0384b19f",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-08-01",
+    "age_group": "7+ years",
+    "intake_records": 21,
+    "outcome_records": 18
+  },
+  {
+    "row_key": "6885cf450da9e5c8820579dbf7974d00",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-08-01",
+    "age_group": "1-6 years",
+    "intake_records": 208,
+    "outcome_records": 226
+  },
+  {
+    "row_key": "69968b3bdfd35f1b9dc2ebb619286ade",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-10-01",
+    "age_group": "7+ years",
+    "intake_records": 9,
+    "outcome_records": 13
+  },
+  {
+    "row_key": "69fe89a351a0d257f5fec8880f9eb70a",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-09-01",
+    "age_group": "Under 6 months",
+    "intake_records": 353,
+    "outcome_records": 362
+  },
+  {
+    "row_key": "6eb0dfc815c06772512f5cd7b10f5740",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-05-01",
+    "age_group": "7+ years",
+    "intake_records": 18,
+    "outcome_records": 12
+  },
+  {
+    "row_key": "6f05bb647544de966edfe683d1a0dc47",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-05-01",
+    "age_group": "6-11 months",
+    "intake_records": 32,
+    "outcome_records": 37
+  },
+  {
+    "row_key": "700e78e2ae37f4c512bd8854ef24fba7",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-06-01",
+    "age_group": "Unknown",
+    "intake_records": 22,
+    "outcome_records": 52
+  },
+  {
+    "row_key": "710cfbf7ef1328c8473bd76de24d8d57",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-02-01",
+    "age_group": "6-11 months",
+    "intake_records": 44,
+    "outcome_records": 30
+  },
+  {
+    "row_key": "719760aee9aae43d30bfb2672ba5ac13",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-05-01",
+    "age_group": "Under 6 months",
+    "intake_records": 495,
+    "outcome_records": 314
+  },
+  {
+    "row_key": "78b3b7fe3773812f8ee85a157a9c9806",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-04-01",
+    "age_group": "Unknown",
+    "intake_records": 66,
+    "outcome_records": 79
+  },
+  {
+    "row_key": "795b35fe05578910d9e0e0e37240e95a",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-09-01",
+    "age_group": "1-6 years",
+    "intake_records": 133,
+    "outcome_records": 119
+  },
+  {
+    "row_key": "7983e56762fed118db22e9bfbac1f850",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-10-01",
+    "age_group": "7+ years",
+    "intake_records": 20,
+    "outcome_records": 17
+  },
+  {
+    "row_key": "83e916e137c32a0118da95bbeacb1630",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-09-01",
+    "age_group": "Unknown",
+    "intake_records": 45,
+    "outcome_records": 44
+  },
+  {
+    "row_key": "870759d0f728dd202b67798beba118e9",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-09-01",
+    "age_group": "6-11 months",
+    "intake_records": 34,
+    "outcome_records": 33
+  },
+  {
+    "row_key": "8edcdb0514e55d30c2b82158771966d8",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-10-01",
+    "age_group": "Unknown",
+    "intake_records": 40,
+    "outcome_records": 41
+  },
+  {
+    "row_key": "949d3ed2c24cd51f49e97821097534ce",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-07-01",
+    "age_group": "Unknown",
+    "intake_records": 45,
+    "outcome_records": 51
+  },
+  {
+    "row_key": "961c17f8cfed266ac4456c1acb165e9b",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-04-01",
+    "age_group": "Under 6 months",
+    "intake_records": 259,
+    "outcome_records": 238
+  },
+  {
+    "row_key": "98dfc9eb604d5f7c3babf2e7821bfabb",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-06-01",
+    "age_group": "6-11 months",
+    "intake_records": 35,
+    "outcome_records": 27
+  },
+  {
+    "row_key": "9ac9b78ab653d4f7724dcd882923a722",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-08-01",
+    "age_group": "1-6 years",
+    "intake_records": 136,
+    "outcome_records": 158
+  },
+  {
+    "row_key": "a723fc913ebb9672b76876d06bf552fa",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-01-01",
+    "age_group": "7+ years",
+    "intake_records": 25,
+    "outcome_records": 23
+  },
+  {
+    "row_key": "a7dd70ea41ab46037410a83046315e40",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-11-01",
+    "age_group": "6-11 months",
+    "intake_records": 17,
+    "outcome_records": 20
+  },
+  {
+    "row_key": "a7ea17504619c47e85ffddc0e5ec766d",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-10-01",
+    "age_group": "6-11 months",
+    "intake_records": 43,
+    "outcome_records": 37
+  },
+  {
+    "row_key": "b4193f7413b5ccfa8837123f05ddd4c9",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-02-01",
+    "age_group": "1-6 years",
+    "intake_records": 195,
+    "outcome_records": 158
+  },
+  {
+    "row_key": "beb554f9aad475d381fdffe8486318c4",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-05-01",
+    "age_group": "Unknown",
+    "intake_records": 56,
+    "outcome_records": 29
+  },
+  {
+    "row_key": "bebc09efc71af2a89aced40a2ea463a9",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-11-01",
+    "age_group": "Under 6 months",
+    "intake_records": 168,
+    "outcome_records": 261
+  },
+  {
+    "row_key": "bfe40009fe120d2f3f99ea5ef5306338",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-10-01",
+    "age_group": "Under 6 months",
+    "intake_records": 400,
+    "outcome_records": 356
+  },
+  {
+    "row_key": "c1087274bbed61d7b8389d3c314ccd75",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-07-01",
+    "age_group": "Under 6 months",
+    "intake_records": 401,
+    "outcome_records": 624
+  },
+  {
+    "row_key": "c111380a031921ef34e31581273732c9",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-06-01",
+    "age_group": "7+ years",
+    "intake_records": 20,
+    "outcome_records": 25
+  },
+  {
+    "row_key": "c4e1a32465a83dba06e6b566f1975384",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-01-01",
+    "age_group": "Unknown",
+    "intake_records": 15,
+    "outcome_records": 16
+  },
+  {
+    "row_key": "c5ccc3fadb7d6c47bfebc85d408a7262",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-09-01",
+    "age_group": "7+ years",
+    "intake_records": 19,
+    "outcome_records": 23
+  },
+  {
+    "row_key": "c91d97be9a0bcbcde60553a1fd6fccd7",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-08-01",
+    "age_group": "Under 6 months",
+    "intake_records": 380,
+    "outcome_records": 475
+  },
+  {
+    "row_key": "d48c8bb5da0ebf6a78c7f5910d95ac45",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-02-01",
+    "age_group": "7+ years",
+    "intake_records": 14,
+    "outcome_records": 16
+  },
+  {
+    "row_key": "d54ea8fce6b53e10f74b3e714df332e9",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-09-01",
+    "age_group": "Unknown",
+    "intake_records": 7,
+    "outcome_records": 9
+  },
+  {
+    "row_key": "d671c1bff9044141eb847a45b60d452b",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-07-01",
+    "age_group": "6-11 months",
+    "intake_records": 24,
+    "outcome_records": 40
+  },
+  {
+    "row_key": "d7bdcbeb8a9882f1168ba247d8e82f61",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-07-01",
+    "age_group": "1-6 years",
+    "intake_records": 146,
+    "outcome_records": 185
+  },
+  {
+    "row_key": "d8077eed82eb98cd27e1800bd1db5ad8",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-05-01",
+    "age_group": "Unknown",
+    "intake_records": 66,
+    "outcome_records": 64
+  },
+  {
+    "row_key": "dab97b9372b36e907b51de79f97979f9",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-05-01",
+    "age_group": "7+ years",
+    "intake_records": 14,
+    "outcome_records": 20
+  },
+  {
+    "row_key": "dc38cf1f42578023ff6aaff41bfc6e97",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-03-01",
+    "age_group": "6-11 months",
+    "intake_records": 36,
+    "outcome_records": 45
+  },
+  {
+    "row_key": "dd4669a868215c18d6de5700923d7754",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-11-01",
+    "age_group": "7+ years",
+    "intake_records": 12,
+    "outcome_records": 10
+  },
+  {
+    "row_key": "dfacb103c9859f092696a365e70a0353",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-10-01",
+    "age_group": "1-6 years",
+    "intake_records": 172,
+    "outcome_records": 175
+  },
+  {
+    "row_key": "e6ec844f7b88ad9c054ab27383757a63",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-06-01",
+    "age_group": "Under 6 months",
+    "intake_records": 691,
+    "outcome_records": 581
+  },
+  {
+    "row_key": "e7cb6e9fd1acdf4241999f671f805800",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-03-01",
+    "age_group": "Under 6 months",
+    "intake_records": 97,
+    "outcome_records": 81
+  },
+  {
+    "row_key": "eab7bd6fff7231bf4bb0f8b014005898",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-11-01",
+    "age_group": "1-6 years",
+    "intake_records": 130,
+    "outcome_records": 135
+  },
+  {
+    "row_key": "ead083597ff4ac0e06fb00af6eecd514",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-12-01",
+    "age_group": "6-11 months",
+    "intake_records": 31,
+    "outcome_records": 34
+  },
+  {
+    "row_key": "ed5cbaf3b5334fa46aaf81f09c9c895f",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-01-01",
+    "age_group": "6-11 months",
+    "intake_records": 30,
+    "outcome_records": 27
+  },
+  {
+    "row_key": "f1e6baffa6e18383ffd3b7747ace5dc2",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-06-01",
+    "age_group": "6-11 months",
+    "intake_records": 20,
+    "outcome_records": 22
+  },
+  {
+    "row_key": "f39739ed16cee134e0882cfd02e0f442",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-12-01",
+    "age_group": "Unknown",
+    "intake_records": 14,
+    "outcome_records": 15
+  },
+  {
+    "row_key": "f3edee2e15680caf897a7a81bba6243b",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-06-01",
+    "age_group": "1-6 years",
+    "intake_records": 224,
+    "outcome_records": 210
+  },
+  {
+    "row_key": "f4cadb7b2fa5ee1d2863d138f3dceeb0",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-11-01",
+    "age_group": "6-11 months",
+    "intake_records": 35,
+    "outcome_records": 30
+  },
+  {
+    "row_key": "f9fff3f68073fe0f2434947679999491",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-06-01",
+    "age_group": "7+ years",
+    "intake_records": 20,
+    "outcome_records": 18
+  },
+  {
+    "row_key": "fa9440424abe1916b73124090e4c22f0",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-09-01",
+    "age_group": "1-6 years",
+    "intake_records": 195,
+    "outcome_records": 183
+  },
+  {
+    "row_key": "fa9bd6a412174f3c77630fcb9d6a8862",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-10-01",
+    "age_group": "1-6 years",
+    "intake_records": 192,
+    "outcome_records": 166
+  },
+  {
+    "row_key": "fb351fa720de3ca704264e578410856c",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-07-01",
+    "age_group": "Under 6 months",
+    "intake_records": 381,
+    "outcome_records": 421
+  },
+  {
+    "row_key": "fc6bcc68b652476d560b608b554a86c7",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-08-01",
+    "age_group": "7+ years",
+    "intake_records": 12,
+    "outcome_records": 17
+  },
+  {
+    "row_key": "fcc0a7e922719c786ca15b704700c1ae",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-04-01",
+    "age_group": "1-6 years",
+    "intake_records": 204,
+    "outcome_records": 182
+  },
+  {
+    "row_key": "fe5c5a5c6000cc7c7bc9c66c4ff0acdb",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2026-01-01",
+    "age_group": "1-6 years",
+    "intake_records": 158,
+    "outcome_records": 149
+  },
+  {
+    "row_key": "ff96bc251ae44a8bd5a7022830cc513e",
+    "batch_id": "af_2e3024df1eb925daec71",
+    "fetched_at": "2026-11-23 22:29:11.870254+00:00",
+    "event_month": "2025-07-01",
+    "age_group": "7+ years",
+    "intake_records": 27,
+    "outcome_records": 28
+  }
+]

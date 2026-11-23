@@ -1,0 +1,5 @@
+requests==2.33.0
+dbt-core==1.12.7
+dbt-snowflake==1.12.5
+snowflake-connector-python==4.8.1
+apache-airflow-providers-snowflake==6.21.0

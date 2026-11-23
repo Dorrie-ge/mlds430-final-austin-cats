@@ -1,0 +1,17 @@
+.env
+.streamlit/secrets.toml
+profiles.yml
+*.p8
+*.pem
+*.key
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+runtime/
+airflow/.astro/
+airflow/docker-compose.override.yml
+airflow/.env

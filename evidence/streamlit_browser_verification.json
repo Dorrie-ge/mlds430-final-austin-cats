@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8501",
+  "data_mode": "Snowflake · latest published batch",
+  "published_batch": "af_2e3024df1eb925daec71",
+  "default_months": [
+    "2025-06",
+    "2026-10"
+  ],
+  "default_metrics": {
+    "intake_records": 10103,
+    "outcome_records": 10439,
+    "adoption_share_display": "53.5%",
+    "unknown_age_outcomes": 612
+  },
+  "observed_browser_interactions": [
+    {
+      "action": "Clear all age selections",
+      "result": "No records for these filters. Select at least one age group and a wider month range."
+    },
+    {
+      "action": "Select 7+ years",
+      "result": {
+        "intake_records": 308,
+        "outcome_records": 304,
+        "adoption_share_display": "40.8%",
+        "unknown_age_outcomes": 0
+      }
+    },
+    {
+      "action": "Select all ages again",
+      "result": "10,439 outcomes and 53.5% adoption share restored"
+    }
+  ],
+  "automated_app_and_python_tests": "9 passed",
+  "screenshots": "Genuine browser captures in screenshots/"
+}

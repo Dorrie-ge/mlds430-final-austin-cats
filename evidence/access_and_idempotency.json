@@ -1,0 +1,33 @@
+{
+  "batch_id": "af_2e3024df1eb925daec71",
+  "raw_rows_after_idempotent_reload": [
+    [
+      "intakes",
+      11292,
+      11292
+    ],
+    [
+      "outcomes",
+      11366,
+      11366
+    ]
+  ],
+  "raw_count_query_id": "01c89cca-030a-1575-0012-c366000cc332",
+  "app_identity": [
+    "FINAL_APP_USER",
+    "FINAL_APP_ROLE"
+  ],
+  "app_select_objects": [
+    "MLDS430_FINAL.ANALYTICS.MART_CAT_AGE_OUTCOMES",
+    "MLDS430_FINAL.ANALYTICS.MART_CAT_MONTHLY_FLOW",
+    "MLDS430_FINAL.RAW.BATCHES"
+  ],
+  "MART_CAT_MONTHLY_FLOW": {
+    "rows": 95,
+    "query_id": "01c89cca-030a-1575-0012-c366000cc33a"
+  },
+  "MART_CAT_AGE_OUTCOMES": {
+    "rows": 504,
+    "query_id": "01c89cca-030a-1575-0012-c366000cc33e"
+  }
+}
